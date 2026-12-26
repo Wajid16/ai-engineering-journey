@@ -1,0 +1,198 @@
+filters:
+  and:
+    - '!file.inFolder("_Templates")'
+formulas:
+  checks: '(if(note["lessons-done"], 1, 0) + if(note["notes-done"], 1, 0) + if(note["exercises-done"], 1, 0) + if(note["project-done"], 1, 0) + if(note["certificate-done"], 1, 0) + if(note["linkedin-done"], 1, 0) + if(note["portfolio-done"], 1, 0) + if(note["recall-done"], 1, 0) + if(note["interview-done"], 1, 0)).toString() + " / 9"'
+  lessons: 'if(note["lessons-total"] > 0, note["lessons-watched"].toString() + " / " + note["lessons-total"].toString(), "not set")'
+  hours: 'if(minutes, (minutes / 60).round(1), 0)'
+  days_left: 'if(deadline, (date(deadline) - today()).days.floor(), "")'
+properties:
+  file.name:
+    displayName: "Name"
+  note.next-action:
+    displayName: "Next action tonight"
+  note.stage:
+    displayName: "Stage"
+  note.target:
+    displayName: "Target"
+  formula.checks:
+    displayName: "Checks"
+  formula.lessons:
+    displayName: "Topics done"
+  formula.hours:
+    displayName: "Hours"
+  formula.days_left:
+    displayName: "Days left"
+  note.dsa:
+    displayName: "DSA solved"
+  note.night:
+    displayName: "Night"
+  note.streak:
+    displayName: "Streak"
+  note.lesson:
+    displayName: "Lesson"
+  note.takeaway:
+    displayName: "Takeaway"
+  note.status:
+    displayName: "Status"
+  note.issuer:
+    displayName: "From"
+  note.tool:
+    displayName: "Tool"
+  note.score:
+    displayName: "Score / 10"
+  note.proof-link:
+    displayName: "Proof link"
+  note.lessons-done:
+    displayName: "1. Lessons"
+  note.notes-done:
+    displayName: "2. Notes"
+  note.exercises-done:
+    displayName: "3. Exercises"
+  note.project-done:
+    displayName: "4. Project"
+  note.certificate-done:
+    displayName: "5. Certificate"
+  note.linkedin-done:
+    displayName: "6. LinkedIn"
+  note.portfolio-done:
+    displayName: "7. Portfolio"
+  note.recall-done:
+    displayName: "8. Recall"
+  note.interview-done:
+    displayName: "9. Interview"
+views:
+  - type: table
+    name: "Now"
+    filters:
+      and:
+        - 'type == "tool"'
+        - 'active == true'
+    order:
+      - file.name
+      - stage
+      - next-action
+      - formula.lessons
+      - formula.checks
+      - target
+  - type: kanban
+    name: "Pipeline"
+    filters:
+      and:
+        - 'type == "tool"'
+    groupBy:
+      property: note.stage
+      direction: ASC
+    groupOrder:
+      - Queue
+      - Learn
+      - Practice
+      - Certify
+      - Showcase
+      - Review
+      - Done
+    order:
+      - file.name
+      - formula.checks
+    sort:
+      - property: order
+        direction: ASC
+  - type: table
+    name: "Checks"
+    filters:
+      and:
+        - 'type == "tool"'
+    order:
+      - file.name
+      - formula.checks
+      - lessons-done
+      - notes-done
+      - exercises-done
+      - project-done
+      - certificate-done
+      - linkedin-done
+      - portfolio-done
+      - recall-done
+      - interview-done
+    sort:
+      - property: order
+        direction: ASC
+  - type: table
+    name: "Streak"
+    limit: 1
+    filters:
+      and:
+        - 'type == "night"'
+    order:
+      - streak
+      - night
+      - lesson
+      - takeaway
+    sort:
+      - property: night
+        direction: DESC
+  - type: table
+    name: "Last 7 nights"
+    filters:
+      and:
+        - 'type == "night"'
+        - 'date(night) > today() - "7d"'
+    order:
+      - night
+      - formula.hours
+      - lesson
+      - dsa
+      - takeaway
+    sort:
+      - property: night
+        direction: DESC
+    summaries:
+      formula.hours: Sum
+      dsa: Sum
+  - type: table
+    name: "All nights"
+    filters:
+      and:
+        - 'type == "night"'
+    order:
+      - night
+      - formula.hours
+      - lesson
+      - dsa
+      - streak
+      - takeaway
+    sort:
+      - property: night
+        direction: DESC
+    summaries:
+      formula.hours: Sum
+      dsa: Sum
+  - type: table
+    name: "Certificates"
+    filters:
+      and:
+        - 'type == "certificate"'
+    order:
+      - file.name
+      - issuer
+      - tool
+      - status
+      - formula.days_left
+      - proof-link
+    sort:
+      - property: status
+        direction: ASC
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: "Design rounds"
+    filters:
+      and:
+        - 'type == "design"'
+    order:
+      - file.name
+      - status
+      - score
+    sort:
+      - property: level
+        direction: ASC

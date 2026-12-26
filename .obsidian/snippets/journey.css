@@ -1,0 +1,3 @@
+/* Home, Progress and Certificates: wide page, no properties box */
+.dashboard { --file-line-width: 1220px; }
+.dashboard .metadata-container { display: none !important; }

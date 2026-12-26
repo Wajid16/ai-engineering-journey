@@ -1,0 +1,29 @@
+# Stays on this computer
+00 Inbox/
+_Private/
+.obsidian/workspace*.json
+.obsidian/cache
+.trash/
+.claude/
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*.json
+secrets.*
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# System
+.DS_Store
+Thumbs.db
+desktop.ini

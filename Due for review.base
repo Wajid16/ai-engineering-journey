@@ -1,0 +1,73 @@
+filters:
+  and:
+    - type == "lesson"
+    - '!file.inFolder("_Templates")'
+formulas:
+  next_review: if(!studied, "", if(!note["recall-day-1"], date(studied) + "1d", if(!note["recall-day-7"], date(studied) + "7d", if(!note["recall-day-30"], date(studied) + "30d", ""))))
+  is_due: if(!studied, false, if(!note["recall-day-1"], date(studied) + "1d" <= today(), if(!note["recall-day-7"], date(studied) + "7d" <= today(), if(!note["recall-day-30"], date(studied) + "30d" <= today(), false))))
+  round: if(!note["recall-day-1"], "Day 1", if(!note["recall-day-7"], "Day 7", if(!note["recall-day-30"], "Day 30", "Finished")))
+properties:
+  file.name:
+    displayName: Note
+  formula.next_review:
+    displayName: Next review
+  formula.round:
+    displayName: Round
+  note.tool:
+    displayName: Tool
+  note.studied:
+    displayName: Studied
+  note.in-my-words:
+    displayName: In my words
+  note.recall-day-1:
+    displayName: Day 1
+  note.recall-day-7:
+    displayName: Day 7
+  note.recall-day-30:
+    displayName: Day 30
+  note.recall-score:
+    displayName: Day 30 score %
+views:
+  - type: table
+    name: Due today
+    filters:
+      and:
+        - formula.is_due == true
+    order:
+      - file.name
+      - tool
+      - formula.round
+      - recall-day-1
+      - recall-day-7
+      - recall-day-30
+    sort:
+      - property: formula.next_review
+        direction: ASC
+  - type: table
+    name: Coming up
+    filters:
+      and:
+        - formula.is_due == false
+        - formula.round != "Finished"
+    order:
+      - file.name
+      - tool
+      - formula.round
+      - formula.next_review
+    sort:
+      - property: formula.next_review
+        direction: ASC
+  - type: table
+    name: All notes
+    order:
+      - file.name
+      - tool
+      - studied
+      - in-my-words
+      - formula.round
+      - recall-score
+    sort:
+      - property: studied
+        direction: DESC
+    summaries:
+      in-my-words: Checked
