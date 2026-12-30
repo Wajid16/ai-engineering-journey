@@ -3,9 +3,9 @@ type: tool
 order: 1
 stage: Learn
 active: true
-next-action: "Topic 1: set up Python and VS Code"
+next-action: "Stage 1: read notes 1 to 7, fill In my words, do the exercises"
 started: 2026-12-26
-target: 2027-01-16
+target: 2027-01-30
 lessons-watched: 0
 lessons-total: 53
 lessons-done: false
@@ -27,7 +27,7 @@ interview-done: false
 | Base course | [CampusX: 100 Days of Python Programming](https://www.youtube.com/playlist?list=PLKnIA16_Rmvb1RYR-iTA_hzckhdONtSW4) |
 | Certificate | [[CS50P]], then [[freeCodeCamp Python]] |
 | Proof you ship | Typed command-line app with tests |
-| Weeks | 3 for the topics, by January 16. Project and certificate follow |
+| Weeks | About 5 for the topics, by January 30. Project and certificate follow |
 
 ## Done means all 9 are ticked (in the properties above)
 

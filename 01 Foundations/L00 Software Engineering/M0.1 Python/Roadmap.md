@@ -7,17 +7,19 @@ tool: "[[1 Python core]]"
 > [!abstract] How this list was made
 > Every topic from [CampusX level 0, Python](https://ai-engineer-roadmap-2026.vercel.app/level/0/), checked against the [official Python tutorial](https://docs.python.org/3/tutorial/), plus what AI jobs and interviews need. Then put in an order where each topic only uses what came before.
 >
-> **53 topics, 9 stages, about 27 hours of video.** The base is CampusX. Where it has a gap, I picked a separate Hindi or Urdu video.
+> **53 topics, 9 stages.** You learn from the notes in `Lessons/`. The videos are the backup, for a topic that is not clear. Watching all of them would take about 27 hours. The base is CampusX. Where it has a gap, I picked a separate Hindi or Urdu video.
 
 ## Pace
 
 | By | Finish | Topics |
 | --- | --- | --- |
-| Saturday, January 2 | Stages 1 to 4 | 1 to 26 |
-| Saturday, January 9 | Stages 5 and 6 | 27 to 39 |
-| Saturday, January 16 | Stages 7 to 9 | 40 to 53 |
+| Saturday, January 2 | Stage 1 | 1 to 7 |
+| Saturday, January 9 | Stages 2 and 3 | 8 to 20 |
+| Saturday, January 16 | Stages 4 and 5 | 21 to 31 |
+| Saturday, January 23 | Stages 6 and 7 | 32 to 43 |
+| Saturday, January 30 | Stages 8 and 9 | 44 to 53 |
 
-That is about 90 minutes of video a night, 6 nights a week, plus typing and exercises. It is a full pace. If a week slips, move the date. Never skip a topic.
+That is about 2 topics a night, 6 nights a week: read the note, type the code, do the exercise. It is a full pace. If a week slips, move the date. Never skip a topic.
 
 ## The topics
 
@@ -192,7 +194,7 @@ Tkinter and desktop apps (AI jobs don't ask for them), NumPy and pandas (when a 
 | 6 | Weeks 3, 4, 6, 8 |
 | 8 | Weeks 5, 7, 9, then the final project |
 
-It can continue after January 16. The deadline is June 30, 2027.
+It can continue after January 30. The deadline is June 30, 2027.
 
 > [!danger] Your rule for CS50P
 > No Claude, ChatGPT or Copilot on its problems. Its honesty policy bans them and allows only CS50's own duck. Details: [[CS50P]].

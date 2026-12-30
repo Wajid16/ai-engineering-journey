@@ -1,277 +1,37 @@
 {
-  "nodes": [
-    {
-      "id": "3fb99b74414966c0",
-      "type": "group",
-      "x": 0,
-      "y": 0,
-      "width": 460,
-      "height": 620,
-      "label": "1 First steps",
-      "color": "1"
-    },
-    {
-      "id": "4d7ef1978de39644",
-      "type": "text",
-      "x": 20,
-      "y": 20,
-      "width": 420,
-      "height": 580,
-      "text": "**1. Setup**  \ninstall Python and VS Code, run your first file\n\n**2. print and comments**  \nshow text, separators, notes in code\n\n**3. Variables and names**  \nnames point to values, naming rules, keywords\n\n**4. Data types and literals**  \nint, float, str, bool, None\n\n**5. Input and type conversion**  \nread from the user, text to number\n\n**6. Operators**  \nmath, comparison, and / or / not, in, is\n\n**7. f-strings**  \nclean text with values inside"
-    },
-    {
-      "id": "f8ef2684d0662a81",
-      "type": "group",
-      "x": 540,
-      "y": 0,
-      "width": 460,
-      "height": 620,
-      "label": "2 Decisions and loops",
-      "color": "2"
-    },
-    {
-      "id": "211fa9f992f47331",
-      "type": "text",
-      "x": 560,
-      "y": 20,
-      "width": 420,
-      "height": 580,
-      "text": "**8. if, elif, else**  \nconditions, nesting, indentation\n\n**9. match**  \na cleaner choice between many cases\n\n**10. while loops**  \nrepeat until something changes\n\n**11. for loops and range**  \ngo through items, nested loops\n\n**12. break, continue, pass**  \nleave, skip, do nothing, and else on a loop"
-    },
-    {
-      "id": "774688bcb2692d61",
-      "type": "group",
-      "x": 1080,
-      "y": 0,
-      "width": 460,
-      "height": 620,
-      "label": "3 Data structures",
-      "color": "3"
-    },
-    {
-      "id": "85a6de65e5365aca",
-      "type": "text",
-      "x": 1100,
-      "y": 20,
-      "width": 420,
-      "height": 580,
-      "text": "**13. Strings: index and slice**  \npositions, slices, strings can't change\n\n**14. String operations and methods**  \njoin, split, strip, replace, find\n\n**15. Lists**  \nadd, remove, sort, copy, loop\n\n**16. Tuples**  \nfixed records and unpacking\n\n**17. Sets**  \nunique items, fast membership\n\n**18. Dictionaries**  \nlook up by key, count, group\n\n**19. Comprehensions**  \nbuild lists, dicts and sets in one line\n\n**20. collections module**  \nCounter, defaultdict, deque, namedtuple"
-    },
-    {
-      "id": "556f216af683d245",
-      "type": "group",
-      "x": 0,
-      "y": 760,
-      "width": 460,
-      "height": 620,
-      "label": "4 Functions and how Python thinks",
-      "color": "4"
-    },
-    {
-      "id": "5ca117f05edf0b97",
-      "type": "text",
-      "x": 20,
-      "y": 780,
-      "width": 420,
-      "height": 580,
-      "text": "**21. Built-ins and modules**  \nwhat Python gives you free, and import\n\n**22. Functions**  \nparameters, return, scope, docstrings\n\n**23. Flexible arguments**  \ndefaults, keyword arguments, `*args`, `**kwargs`\n\n**24. Mutability and references**  \nwho shares what in memory, copy or deep copy\n\n**25. lambda, map, filter, sorted**  \npass a function as a value\n\n**26. Recursion**  \na function that calls itself, and memoization"
-    },
-    {
-      "id": "e86bfd7088635e18",
-      "type": "group",
-      "x": 540,
-      "y": 760,
-      "width": 460,
-      "height": 620,
-      "label": "5 Classes and objects",
-      "color": "5"
-    },
-    {
-      "id": "432ab282340579c3",
-      "type": "text",
-      "x": 560,
-      "y": 780,
-      "width": 420,
-      "height": 580,
-      "text": "**27. Classes and objects**  \nclass, `self`, `__init__`, attributes (first hour)\n\n**28. Encapsulation and static**  \nprotect data, class or instance, properties (second hour)\n\n**29. Inheritance**  \nshare and extend, super (third hour)\n\n**30. Polymorphism and abstraction**  \nsame call, different behaviour (last hour)\n\n**31. Dataclasses**  \nless typing for classes that hold data"
-    },
-    {
-      "id": "cd090f4d85805d52",
-      "type": "group",
-      "x": 1080,
-      "y": 760,
-      "width": 460,
-      "height": 620,
-      "label": "6 Errors, files and the outside world",
-      "color": "6"
-    },
-    {
-      "id": "2f15f5bfe95a059f",
-      "type": "text",
-      "x": 1100,
-      "y": 780,
-      "width": 420,
-      "height": 580,
-      "text": "**32. Exceptions, modules and packages**  \ntry, except, else, finally, raise, your own errors\n\n**33. Running or importing**  \n`if __name__ == \"__main__\"`\n\n**34. Files and JSON**  \nread, write, append, save data\n\n**35. Context managers**  \nwith, and guaranteed cleanup\n\n**36. CSV files**  \nrows and columns\n\n**37. Paths and folders**  \npathlib, the same on every computer\n\n**38. Environment variables**  \n.env files, and keeping API keys secret\n\n**39. Dates and times**  \nnow, differences, formats, time zones"
-    },
-    {
-      "id": "c458c775264b6de2",
-      "type": "group",
-      "x": 0,
-      "y": 1520,
-      "width": 460,
-      "height": 620,
-      "label": "7 Python that impresses",
-      "color": "1"
-    },
-    {
-      "id": "cb984c467e13e570",
-      "type": "text",
-      "x": 20,
-      "y": 1540,
-      "width": 420,
-      "height": 580,
-      "text": "**40. Iterators**  \nwhat a for loop really does\n\n**41. Generators**  \nyield, one item at a time\n\n**42. Decorators and namespaces**  \nwrap a function, closures\n\n**43. Regular expressions**  \nfind patterns in text"
-    },
-    {
-      "id": "89195bc8c6b0f2aa",
-      "type": "group",
-      "x": 540,
-      "y": 1520,
-      "width": 460,
-      "height": 620,
-      "label": "8 Work like a professional",
-      "color": "2"
-    },
-    {
-      "id": "9d0247245a53e452",
-      "type": "text",
-      "x": 560,
-      "y": 1540,
-      "width": 420,
-      "height": 580,
-      "text": "**44. uv and environments**  \nprojects, dependencies, lock file\n\n**45. Type hints**  \nsay what goes in and out, and check it\n\n**46. Pydantic**  \nreject bad data at the door\n\n**47. Logging**  \nbetter than print, levels, files\n\n**48. Debugging**  \ntracebacks, breakpoints, stepping\n\n**49. pytest**  \ntests, edge cases, fakes\n\n**50. Command-line apps**  \nargparse"
-    },
-    {
-      "id": "83a7cb712ce07f62",
-      "type": "group",
-      "x": 1080,
-      "y": 1520,
-      "width": 460,
-      "height": 620,
-      "label": "9 Many things at once",
-      "color": "3"
-    },
-    {
-      "id": "d6dbd3d1cccac6da",
-      "type": "text",
-      "x": 1100,
-      "y": 1540,
-      "width": 420,
-      "height": 580,
-      "text": "**51. Calling an API**  \nrequests, JSON back, status codes, timeouts\n\n**52. Threads and processes**  \nwaiting work or calculating work, the GIL\n\n**53. async and await**  \nevent loop, tasks, gather, limits"
-    },
-    {
-      "id": "d07f3523179ed47b",
-      "type": "text",
-      "x": 1640,
-      "y": 1700,
-      "width": 340,
-      "height": 260,
-      "color": "6",
-      "text": "# pulse\n\nYour mini project: check many APIs at once.\n\nTyped, tested, async."
-    },
-    {
-      "id": "8c256ec17b94c09c",
-      "type": "file",
-      "x": 1640,
-      "y": 0,
-      "width": 520,
-      "height": 420,
-      "file": "01 Foundations/L00 Software Engineering/M0.1 Python/Roadmap.md"
-    },
-    {
-      "id": "d71fa8c12a5fedf7",
-      "type": "file",
-      "x": 1640,
-      "y": 480,
-      "width": 520,
-      "height": 420,
-      "file": "01 Foundations/L00 Software Engineering/M0.1 Python/Practice.md"
-    },
-    {
-      "id": "2388e2e249ad702c",
-      "type": "file",
-      "x": 1640,
-      "y": 960,
-      "width": 520,
-      "height": 420,
-      "file": "01 Foundations/L00 Software Engineering/M0.1 Python/Interview bank.md"
-    }
-  ],
-  "edges": [
-    {
-      "id": "da4cd2a6be8f8fc9",
-      "fromNode": "3fb99b74414966c0",
-      "fromSide": "right",
-      "toNode": "f8ef2684d0662a81",
-      "toSide": "left"
-    },
-    {
-      "id": "12bd9a07d06e96da",
-      "fromNode": "f8ef2684d0662a81",
-      "fromSide": "right",
-      "toNode": "774688bcb2692d61",
-      "toSide": "left"
-    },
-    {
-      "id": "921006089791d504",
-      "fromNode": "774688bcb2692d61",
-      "fromSide": "bottom",
-      "toNode": "556f216af683d245",
-      "toSide": "top"
-    },
-    {
-      "id": "08d20c370f40263d",
-      "fromNode": "556f216af683d245",
-      "fromSide": "right",
-      "toNode": "e86bfd7088635e18",
-      "toSide": "left"
-    },
-    {
-      "id": "61ad1bcc39c6c009",
-      "fromNode": "e86bfd7088635e18",
-      "fromSide": "right",
-      "toNode": "cd090f4d85805d52",
-      "toSide": "left"
-    },
-    {
-      "id": "5d46536ee2fbc543",
-      "fromNode": "cd090f4d85805d52",
-      "fromSide": "bottom",
-      "toNode": "c458c775264b6de2",
-      "toSide": "top"
-    },
-    {
-      "id": "c3b3e77c1186ed9f",
-      "fromNode": "c458c775264b6de2",
-      "fromSide": "right",
-      "toNode": "89195bc8c6b0f2aa",
-      "toSide": "left"
-    },
-    {
-      "id": "40cc211416124715",
-      "fromNode": "89195bc8c6b0f2aa",
-      "fromSide": "right",
-      "toNode": "83a7cb712ce07f62",
-      "toSide": "left"
-    },
-    {
-      "id": "d624c806a326ec59",
-      "fromNode": "83a7cb712ce07f62",
-      "fromSide": "right",
-      "toNode": "d07f3523179ed47b",
-      "toSide": "left"
-    }
-  ]
+	"nodes":[
+		{"id":"3fb99b74414966c0","type":"group","x":0,"y":0,"width":460,"height":620,"label":"1 First steps","color":"1"},
+		{"id":"4d7ef1978de39644","type":"text","x":20,"y":20,"width":420,"height":580,"text":"**1. Setup**  \ninstall Python and VS Code, run your first file\n\n**2. print and comments**  \nshow text, separators, notes in code\n\n**3. Variables and names**  \nnames point to values, naming rules, keywords\n\n**4. Data types and literals**  \nint, float, str, bool, None\n\n**5. Input and type conversion**  \nread from the user, text to number\n\n**6. Operators**  \nmath, comparison, and / or / not, in, is\n\n**7. f-strings**  \nclean text with values inside"},
+		{"id":"f8ef2684d0662a81","type":"group","x":540,"y":0,"width":460,"height":620,"label":"2 Decisions and loops","color":"2"},
+		{"id":"211fa9f992f47331","type":"text","x":560,"y":20,"width":420,"height":580,"text":"**8. if, elif, else**  \nconditions, nesting, indentation\n\n**9. match**  \na cleaner choice between many cases\n\n**10. while loops**  \nrepeat until something changes\n\n**11. for loops and range**  \ngo through items, nested loops\n\n**12. break, continue, pass**  \nleave, skip, do nothing, and else on a loop"},
+		{"id":"774688bcb2692d61","type":"group","x":1080,"y":0,"width":460,"height":620,"label":"3 Data structures","color":"3"},
+		{"id":"85a6de65e5365aca","type":"text","x":1100,"y":20,"width":420,"height":580,"text":"**13. Strings: index and slice**  \npositions, slices, strings can't change\n\n**14. String operations and methods**  \njoin, split, strip, replace, find\n\n**15. Lists**  \nadd, remove, sort, copy, loop\n\n**16. Tuples**  \nfixed records and unpacking\n\n**17. Sets**  \nunique items, fast membership\n\n**18. Dictionaries**  \nlook up by key, count, group\n\n**19. Comprehensions**  \nbuild lists, dicts and sets in one line\n\n**20. collections module**  \nCounter, defaultdict, deque, namedtuple"},
+		{"id":"556f216af683d245","type":"group","x":0,"y":760,"width":460,"height":620,"label":"4 Functions and how Python thinks","color":"4"},
+		{"id":"5ca117f05edf0b97","type":"text","x":20,"y":780,"width":420,"height":580,"text":"**21. Built-ins and modules**  \nwhat Python gives you free, and import\n\n**22. Functions**  \nparameters, return, scope, docstrings\n\n**23. Flexible arguments**  \ndefaults, keyword arguments, `*args`, `**kwargs`\n\n**24. Mutability and references**  \nwho shares what in memory, copy or deep copy\n\n**25. lambda, map, filter, sorted**  \npass a function as a value\n\n**26. Recursion**  \na function that calls itself, and memoization"},
+		{"id":"e86bfd7088635e18","type":"group","x":540,"y":760,"width":460,"height":620,"label":"5 Classes and objects","color":"5"},
+		{"id":"432ab282340579c3","type":"text","x":560,"y":780,"width":420,"height":580,"text":"**27. Classes and objects**  \nclass, `self`, `__init__`, attributes (first hour)\n\n**28. Encapsulation and static**  \nprotect data, class or instance, properties (second hour)\n\n**29. Inheritance**  \nshare and extend, super (third hour)\n\n**30. Polymorphism and abstraction**  \nsame call, different behaviour (last hour)\n\n**31. Dataclasses**  \nless typing for classes that hold data"},
+		{"id":"cd090f4d85805d52","type":"group","x":1080,"y":760,"width":460,"height":620,"label":"6 Errors, files and the outside world","color":"6"},
+		{"id":"2f15f5bfe95a059f","type":"text","x":1100,"y":780,"width":420,"height":580,"text":"**32. Exceptions, modules and packages**  \ntry, except, else, finally, raise, your own errors\n\n**33. Running or importing**  \n`if __name__ == \"__main__\"`\n\n**34. Files and JSON**  \nread, write, append, save data\n\n**35. Context managers**  \nwith, and guaranteed cleanup\n\n**36. CSV files**  \nrows and columns\n\n**37. Paths and folders**  \npathlib, the same on every computer\n\n**38. Environment variables**  \n.env files, and keeping API keys secret\n\n**39. Dates and times**  \nnow, differences, formats, time zones"},
+		{"id":"c458c775264b6de2","type":"group","x":0,"y":1520,"width":460,"height":620,"label":"7 Python that impresses","color":"1"},
+		{"id":"cb984c467e13e570","type":"text","x":20,"y":1540,"width":420,"height":580,"text":"**40. Iterators**  \nwhat a for loop really does\n\n**41. Generators**  \nyield, one item at a time\n\n**42. Decorators and namespaces**  \nwrap a function, closures\n\n**43. Regular expressions**  \nfind patterns in text"},
+		{"id":"89195bc8c6b0f2aa","type":"group","x":540,"y":1520,"width":460,"height":620,"label":"8 Work like a professional","color":"2"},
+		{"id":"9d0247245a53e452","type":"text","x":560,"y":1540,"width":420,"height":580,"text":"**44. uv and environments**  \nprojects, dependencies, lock file\n\n**45. Type hints**  \nsay what goes in and out, and check it\n\n**46. Pydantic**  \nreject bad data at the door\n\n**47. Logging**  \nbetter than print, levels, files\n\n**48. Debugging**  \ntracebacks, breakpoints, stepping\n\n**49. pytest**  \ntests, edge cases, fakes\n\n**50. Command-line apps**  \nargparse"},
+		{"id":"83a7cb712ce07f62","type":"group","x":1080,"y":1520,"width":460,"height":620,"label":"9 Many things at once","color":"3"},
+		{"id":"d6dbd3d1cccac6da","type":"text","x":1100,"y":1540,"width":420,"height":580,"text":"**51. Calling an API**  \nrequests, JSON back, status codes, timeouts\n\n**52. Threads and processes**  \nwaiting work or calculating work, the GIL\n\n**53. async and await**  \nevent loop, tasks, gather, limits"},
+		{"id":"d07f3523179ed47b","type":"text","x":1640,"y":1700,"width":340,"height":260,"color":"6","text":"# pulse\n\nYour mini project: check many APIs at once.\n\nTyped, tested, async."},
+		{"id":"8c256ec17b94c09c","type":"file","x":1640,"y":0,"width":520,"height":420,"file":"01 Foundations/L00 Software Engineering/M0.1 Python/Roadmap.md"},
+		{"id":"d71fa8c12a5fedf7","type":"file","x":1640,"y":480,"width":520,"height":420,"file":"01 Foundations/L00 Software Engineering/M0.1 Python/Practice.md"},
+		{"id":"2388e2e249ad702c","type":"file","x":1640,"y":960,"width":520,"height":420,"file":"01 Foundations/L00 Software Engineering/M0.1 Python/Interview bank.md"}
+	],
+	"edges":[
+		{"id":"da4cd2a6be8f8fc9","fromNode":"3fb99b74414966c0","fromSide":"right","toNode":"f8ef2684d0662a81","toSide":"left"},
+		{"id":"12bd9a07d06e96da","fromNode":"f8ef2684d0662a81","fromSide":"right","toNode":"774688bcb2692d61","toSide":"left"},
+		{"id":"921006089791d504","fromNode":"774688bcb2692d61","fromSide":"bottom","toNode":"556f216af683d245","toSide":"top"},
+		{"id":"08d20c370f40263d","fromNode":"556f216af683d245","fromSide":"right","toNode":"e86bfd7088635e18","toSide":"left"},
+		{"id":"61ad1bcc39c6c009","fromNode":"e86bfd7088635e18","fromSide":"right","toNode":"cd090f4d85805d52","toSide":"left"},
+		{"id":"5d46536ee2fbc543","fromNode":"cd090f4d85805d52","fromSide":"bottom","toNode":"c458c775264b6de2","toSide":"top"},
+		{"id":"c3b3e77c1186ed9f","fromNode":"c458c775264b6de2","fromSide":"right","toNode":"89195bc8c6b0f2aa","toSide":"left"},
+		{"id":"40cc211416124715","fromNode":"89195bc8c6b0f2aa","fromSide":"right","toNode":"83a7cb712ce07f62","toSide":"left"},
+		{"id":"d624c806a326ec59","fromNode":"83a7cb712ce07f62","fromSide":"right","toNode":"d07f3523179ed47b","toSide":"left"}
+	]
 }

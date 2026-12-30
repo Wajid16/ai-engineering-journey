@@ -12,30 +12,61 @@ recall-score:
 ---
 # {{title}}
 
-> [!tip] Why you care
-> One or two lines from a real AI job: what breaks if you don't know this.
+**In one sentence:** what it is.
 
-## The idea
+**Why you need it:** one or two lines.
 
-Two to four short sentences, like a senior sitting next to you.
+> [!info] Not clear? Watch, then come back
+> Video link, channel, minutes
 
-```mermaid
-flowchart LR
-    A[Before] --> B{What happens} --> C[After]
-```
+## Words to know
+
+| Word | Meaning |
+| --- | --- |
+|  |  |
+
+## 1. First idea
+
+Small example, its output, what happened (a trace table if values change), then:
+
+**Rule:** one line.
+
+## Common mistakes
+
+| Mistake | What happens | What to do |
+| --- | --- | --- |
+|  |  |  |
+
+## In AI work
+
+One short example.
 
 ## Code you typed
 
-Only your own lesson code, 5 to 15 lines.
+Only code he typed himself, 5 to 15 lines.
 
-> [!warning] Gotchas
-> The mistakes people really make here.
+## Practice
 
-> [!example] Where you'll use it
-> One line: FastAPI, RAG or agents.
+Guess first, then open the answer.
 
-> [!info] Not in the lesson
-> Anything added from the official docs or elsewhere, with its link. Delete this box if empty.
+> [!example] Practice box
+>
+> **1. Predict.** What does it print?
+>
+> > [!success]- Answer
+> > The output, and one line on why.
+>
+> **2. Fix it.** What's wrong here?
+>
+> > [!success]- Answer
+> > The fix, and one line on why.
+>
+> **3. Fill the gap.** One missing piece.
+>
+> > [!success]- Answer
+> > The piece, and one line on why.
+>
+> **4. Make it, from a blank file.** The exercise from Practice.md. No answer here.
 
 ## Recall
 
@@ -55,6 +86,12 @@ Only your own lesson code, 5 to 15 lines.
 >
 > **Then they ask:** the follow-up that goes one level deeper.
 
+## Cheat sheet
+
+| Write | Meaning |
+| --- | --- |
+|  |  |
+
 ## In my words
 
-%% Yours. 3 lines from memory, before reading the note above. Then tick in-my-words. %%
+%% Yours. Close the note, then write 3 lines from memory. Then tick in-my-words. %%

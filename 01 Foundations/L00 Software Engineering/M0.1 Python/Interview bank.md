@@ -6,6 +6,28 @@ tool: "[[1 Python core]]"
 
 Say your answer **out loud in English** first, then open it. Under 90 seconds each. These are practice questions written for this tool, in the style big tech rounds use. They are not leaked questions. Starting from zero? Come back to each section after its stage in the Roadmap.
 
+## First steps
+
+> [!question]- Why should a function return a value instead of printing it?
+> A returned value can be reused, tested and combined with other code. Printing locks it to the screen.
+>
+> **Then they ask:** What does a function without `return` give back? `None`.
+
+> [!question]- Python is dynamically typed. Is it also strongly typed?
+> Yes. Types belong to values and are checked while running, but Python won't quietly mix unrelated types: `"a" + 1` raises a `TypeError`.
+>
+> **Then they ask:** What does dynamic typing cost a big codebase? Some type bugs appear only at runtime, so teams add type hints and a checker.
+
+> [!question]- What is short-circuit evaluation?
+> `and` stops at the first false value and `or` at the first true one, so the right side may never run. That makes `user is not None and user.active` safe.
+>
+> **Then they ask:** When does `value or default` cause a bug? When `0`, `""` or `False` is a real answer.
+
+> [!question]- Why is `0.1 + 0.2` not exactly `0.3`?
+> Floats are stored in binary, and most decimal fractions have no exact binary form, so tiny errors appear.
+>
+> **Then they ask:** What do you do about money? Use `Decimal` or whole cents. To compare floats, use `math.isclose`.
+
 ## Core Python
 
 > [!question]- Why is a dictionary lookup fast, and when is it not?
@@ -27,6 +49,28 @@ Say your answer **out loud in English** first, then open it. Under 90 seconds ea
 > A shallow copy makes a new outer container, but the inner objects are shared. A deep copy copies the inner ones too, which costs time and memory.
 >
 > **Then they ask:** When is neither right? When you can avoid changing shared data in the first place.
+
+## Loops, containers and functions
+
+> [!question]- List, tuple, set or dictionary: how do you choose?
+> List for ordered things that change. Tuple for a fixed record. Set for uniqueness and fast "is it in there?". Dictionary to look things up by key.
+>
+> **Then they ask:** What does `x in items` cost in each? O(n) for a list or tuple, O(1) on average for a set or dictionary.
+
+> [!question]- How does Python decide which variable a name means?
+> It looks in this order: local, enclosing function, global, built-in. The first match wins.
+>
+> **Then they ask:** Why do you sometimes get `UnboundLocalError`? Assigning to a name anywhere in a function makes it local in all of it, so reading it earlier fails.
+
+> [!question]- Does Python pass by value or by reference?
+> It passes a reference to the object. Changing the object shows outside the function. Giving the name a new value doesn't.
+>
+> **Then they ask:** How do you protect the caller's list? Work on a copy, or return a new list.
+
+> [!question]- What does memoization fix, and what does it cost?
+> It saves answers so the same call is never computed twice. It costs memory, and it only suits functions that always give the same answer for the same input.
+>
+> **Then they ask:** What goes wrong with an unlimited cache in a server? Memory keeps growing, so set a limit.
 
 ## Errors and files
 

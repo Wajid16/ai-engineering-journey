@@ -24,14 +24,14 @@ The numbers match the [[01 Foundations/L00 Software Engineering/M0.1 Python/Road
 - [ ] **3. Variables and names.** Store two values and swap them. *Twist: Swap them without a third name.*
 - [ ] **4. Data types and literals.** Make one value of each basic type and print its type. *Twist: Why is 0.1 + 0.2 not exactly 0.3?*
 - [ ] **5. Input and type conversion.** Ask for a birth year and print the age. *Twist: What happens if the user types letters?*
-- [ ] **6. Operators.** Split a bill between friends with a tip. *Twist: Predict three mixed expressions on paper before running them.*
-- [ ] **7. f-strings.** Rewrite the bill output with 2 decimals and aligned columns. *Twist: Print a variable's name and value together.*
+- [ ] **6. Operators.** Turn a number of seconds, like 3725, into hours, minutes and seconds. *Twist: Predict three mixed expressions on paper before running them.*
+- [ ] **7. f-strings.** Print three products as a neat table: names on the left, prices on the right with 2 decimals. *Twist: Print a variable's name and value together.*
 
 ### Stage 2 Decisions and loops
 
 - [ ] **8. if, elif, else.** Turn marks into a grade. *Twist: Reorder the conditions. Which order breaks it?*
 - [ ] **9. match.** Build a tiny menu: add, list, quit. *Twist: When is if still better?*
-- [ ] **10. while loops.** Guessing game with a limited number of tries. *Twist: Find two ways it could loop forever.*
+- [ ] **10. while loops.** Ask for a PIN until it's correct. After 3 wrong tries, print "locked". *Twist: Find two ways it could loop forever.*
 - [ ] **11. for loops and range.** Print a multiplication table. *Twist: How many times does the inner line run for size n?*
 - [ ] **12. break, continue, pass.** Find the first number that divides by 7 and stop. *Twist: Report "none found" without an extra flag.*
 
@@ -40,7 +40,7 @@ The numbers match the [[01 Foundations/L00 Software Engineering/M0.1 Python/Road
 - [ ] **13. Strings: index and slice.** Check if a word reads the same backwards. *Twist: Ignore spaces and capitals.*
 - [ ] **14. String operations and methods.** Count the words in a paragraph. *Twist: Punctuation must not count.*
 - [ ] **15. Lists.** Find the second largest number. *Twist: Handle duplicates and a list of one.*
-- [ ] **16. Tuples.** Return a minimum and maximum together and unpack them. *Twist: Why can a tuple be a dictionary key but a list can't?*
+- [ ] **16. Tuples.** Put the smallest and the largest number of a list in one tuple, then unpack it. *Twist, after topic 18: Why can a tuple be a dictionary key but a list can't?*
 - [ ] **17. Sets.** Compare two skill lists: common, missing, extra. *Twist: Why is this faster than lists for a million items?*
 - [ ] **18. Dictionaries.** Count how often each word appears. *Twist: Print the top three.*
 - [ ] **19. Comprehensions.** Rewrite two of your earlier loops as comprehensions. *Twist: Which one became harder to read?*
@@ -49,7 +49,7 @@ The numbers match the [[01 Foundations/L00 Software Engineering/M0.1 Python/Road
 ### Stage 4 Functions and how Python thinks
 
 - [ ] **21. Built-ins and modules.** Make a dice roller with a ready-made module. *Twist: Get the same rolls every run.*
-- [ ] **22. Functions.** Turn your bill splitter into small functions. *Twist: One function, one job: which one breaks the rule?*
+- [ ] **22. Functions.** Take your seconds-to-time program from topic 6 and split it into small functions. *Twist: One function, one job: which one breaks the rule?*
 - [ ] **23. Flexible arguments.** Write an average that takes any number of values. *Twist: What if it gets none?*
 - [ ] **24. Mutability and references.** Change a caller's list by accident inside a function, then fix it. Draw both. *Twist: Now the list has lists inside.*
 - [ ] **25. lambda, map, filter, sorted.** Sort a list of jobs by salary, then by title. *Twist: Highest salary first, but title A to Z.*

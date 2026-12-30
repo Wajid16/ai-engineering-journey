@@ -1,3 +1,10 @@
 /* Home, Progress and Certificates: wide page, no properties box */
 .dashboard { --file-line-width: 1220px; }
 .dashboard .metadata-container { display: none !important; }
+
+/* Lesson notes: calm colour, clear sections, no properties box while reading */
+.markdown-preview-view.lesson .metadata-container { display: none; }
+.lesson { --h1-color: var(--color-purple); --h2-color: var(--color-blue); }
+.markdown-preview-view.lesson h2 { border-bottom: 1px solid var(--background-modifier-border); padding-bottom: 4px; }
+.markdown-preview-view.lesson th { background: var(--background-secondary); }
+.markdown-preview-view.lesson .mermaid { text-align: center; }

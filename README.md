@@ -20,6 +20,6 @@ Start here: [Python roadmap](01%20Foundations/L00%20Software%20Engineering/M0.1%
 
 ## How it is made
 
-Claude helps plan the roadmaps and write up lesson notes after I study them. The practice code and the "In my words" sections are mine.
+Claude helps plan the roadmaps and write the lesson notes, and I learn from them. The practice code and the "In my words" sections are mine.
 
 This is an [Obsidian](https://obsidian.md) vault. Links in double brackets, the maps and the progress boards work when you open the folder in Obsidian.
