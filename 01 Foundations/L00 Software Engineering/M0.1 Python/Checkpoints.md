@@ -260,4 +260,90 @@ cssclasses:
 > > [!success]- Answer
 > > It calculates the same numbers again and again. `@lru_cache(maxsize=None)` above the function saves each result.
 
+## Stage 5 Classes and objects
+
+> [!example] Mixed practice
+>
+> **1. Predict.** What does it print?
+>
+> ```python
+> class Player:
+>     team = "A"
+>
+>     def __init__(self, name):
+>         self.name = name
+>         self.scores = []
+>
+> p = Player("Ali")
+> q = Player("Sara")
+> p.scores.append(5)
+> p.team = "B"
+> print(q.scores, q.team, p.team)
+> ```
+>
+> > [!success]- Answer
+> > ```text
+> > [] A B
+> > ```
+> >
+> > `scores` is created in `__init__`, so each player has a separate list. `p.team = "B"` creates a new attribute in `p` only.
+>
+> **2. Fix it.** This crashes with `AttributeError: 'Truck' object has no attribute 'speed'`.
+>
+> ```python
+> class Vehicle:
+>     def __init__(self, speed):
+>         self.speed = speed
+>
+> class Truck(Vehicle):
+>     def __init__(self, speed, load):
+>         self.load = load
+>
+> print(Truck(80, 500).speed)
+> ```
+>
+> > [!success]- Answer
+> > ```python
+> > class Vehicle:
+> >     def __init__(self, speed):
+> >         self.speed = speed
+> >
+> > class Truck(Vehicle):
+> >     def __init__(self, speed, load):
+> >         super().__init__(speed)
+> >         self.load = load
+> >
+> > print(Truck(80, 500).speed)
+> > ```
+> >
+> > The child has its own `__init__`, so it must call the parent's.
+>
+> **3. Predict.** What does it print?
+>
+> ```python
+> from dataclasses import dataclass
+>
+> @dataclass
+> class Tag:
+>     name: str
+>
+> class Label:
+>     def __init__(self, name):
+>         self.name = name
+>
+> print(Tag("x") == Tag("x"), Label("x") == Label("x"))
+> ```
+>
+> > [!success]- Answer
+> > ```text
+> > True False
+> > ```
+> >
+> > A dataclass gets an `__eq__` that compares the fields. A normal class only asks if it is the same object.
+>
+> **4. Think.** Choose: function, dictionary, dataclass, abstract class or composition? (a) Three databases that must all have a `search` method. (b) Convert Celsius to Fahrenheit. (c) A user with a name, an email and an age, inside your program. (d) A report service that uses a database.
+>
+> > [!success]- Answer
+> > (a) Abstract class. (b) Function. (c) Dataclass. (d) Composition: the service has a database.
+
 Up: [[M0.1 Python]]

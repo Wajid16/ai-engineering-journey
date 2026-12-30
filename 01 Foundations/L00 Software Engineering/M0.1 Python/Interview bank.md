@@ -72,6 +72,38 @@ Say your answer **out loud in English** first, then open it. Under 90 seconds ea
 >
 > **Then they ask:** What goes wrong with an unlimited cache in a server? Memory keeps growing, so set a limit.
 
+## Classes and objects
+
+> [!question]- When do you write a class, and when is a function enough?
+> A class when data and behaviour belong together, or when something must be remembered between calls. A function when input goes in and a result comes out.
+>
+> **Then they ask:** What is a sign that a class was not needed? It has only `__init__` and one method.
+
+> [!question]- What is the difference between a class attribute and an instance attribute?
+> A class attribute exists once and all objects share it. An instance attribute belongs to one object. Python looks in the object first, then in the class.
+>
+> **Then they ask:** What goes wrong with a list as a class attribute? All objects change the same list, so data from one appears in another.
+
+> [!question]- What is the difference between `@classmethod` and `@staticmethod`?
+> A class method receives the class as `cls`, so it is good for a second way to create objects. A static method receives neither the object nor the class. It is a helper function inside the class.
+>
+> **Then they ask:** Why return `cls(...)` and not the class name? Then a child class gets an object of its own type.
+
+> [!question]- Composition or inheritance: how do you decide?
+> Inheritance when "is a" is really true and the child works everywhere the parent works. Composition when one object only uses another. If I am not sure, I choose composition, because parts are easier to replace and test.
+>
+> **Then they ask:** How does this help you test an LLM app? I give the app a fake model from outside, so tests are fast, free and always give the same result.
+
+> [!question]- What is duck typing, and when do you prefer an abstract class?
+> With duck typing, any object with the right methods works. An abstract class finds a missing method earlier, when the object is created. I use it when several people write classes for the same interface.
+>
+> **Then they ask:** Is there something between the two? Yes, `typing.Protocol`: no common parent, but a type checker can check the methods.
+
+> [!question]- You define `__eq__` in a class. Why can you no longer put its objects in a set?
+> Python removes the default `__hash__`, because equal objects must have equal hashes. I add a `__hash__` that uses the same fields, or use a frozen dataclass.
+>
+> **Then they ask:** Why must those fields not change? The hash would change too, and Python would look for the object in the wrong place.
+
 ## Errors and files
 
 > [!question]- When do `else` and `finally` run in a `try` block?

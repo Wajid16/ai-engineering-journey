@@ -269,4 +269,4 @@ Read more: [functools.lru_cache](https://docs.python.org/3/library/functools.htm
 %% Yours. Close the note, then write 3 lines from memory. Then tick in-my-words. %%
 
 ---
-← [[25 lambda, map, filter, sorted]] · Next in the [[01 Foundations/L00 Software Engineering/M0.1 Python/Roadmap|Roadmap]]: topic 27, Classes and objects
+← [[25 lambda, map, filter, sorted]] · Next: [[27 Classes and objects]] →
